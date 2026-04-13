@@ -1,0 +1,36 @@
+/* Estilo geral da página */
+body {
+    font-size: 70px;
+    background-color: #b3d9ff; /* azul bebê */
+    font-family: Arial, sans-serif;
+}
+
+/* Campos de input */
+input {
+    padding: 10px;
+    border: 2px solid #7fb3ff; /* azul claro */
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* Efeito ao focar no input */
+input:focus {
+    border-color: #4da6ff;
+    box-shadow: 0 0 8px rgba(77, 166, 255, 0.5);
+    outline: none;
+}
+
+/* Classe para esconder elementos */
+.hidden {
+    display: none;
+}
+
+/* Lucro baixo */
+.lucro-baixo {
+    color: #5dade2; /* azul claro */
+}
+
+/* Lucro alto */
+.lucro-alto {
+    color: #1f618d; /* azul mais escuro */
+}
